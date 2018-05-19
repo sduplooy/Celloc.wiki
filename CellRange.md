@@ -1,3 +1,5 @@
+# Translate
+
 To translate a range to a zero-based tuple, specify the range and the offset type as `Offset.ZeroBased`:
 
 ```C#
@@ -23,3 +25,21 @@ CellRange.Translate(((0,0),(0,0)), Offset.ZeroBased) //A1:A1
 ```
 
 The default `Offset` is `None`.
+
+# IsSameRow
+
+To check whether a range is in the same row, use the `IsSameRow` method:
+
+```C#
+CellRange.IsSameRow("A1:D1") //true
+CellRange.IsSameRow(((0, 0), (20, 0))) //true
+```
+
+# IsSameColumn
+
+To check whether a range is in the same column, use the `IsSameColumn` method:
+
+```C#
+CellRange.IsSameColumn("A1:A20") //true
+CellRange.IsSameColumn(((0, 0), (0, 20))) //true
+```
