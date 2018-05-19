@@ -1,5 +1,3 @@
-# CellIndex
-
 To translate a cell value to a zero-based tuple, specify the cell and the offset type as `Offset.ZeroBased`:
 
 ```C#
