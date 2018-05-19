@@ -5,6 +5,7 @@ Celloc is a cell index translator that translates, for example, A1 to (0,0) or (
 
 # How do I get it?
 
+To install the package from NuGet, run the following command:
 `PM> Install-Package Celloc`
 
 # Acknowledgements
